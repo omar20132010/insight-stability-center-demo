@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#021247"/>
+      <stop offset="60%" stop-color="#0b39a8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#abg)"/>
+  <circle cx="680" cy="120" r="160" fill="#0ea5e9" fill-opacity="0.18"/>
+  <circle cx="140" cy="390" r="160" fill="#38bdf8" fill-opacity="0.12"/>
+
+  <!-- Analytical HPLC Monitor -->
+  <rect x="90" y="95" width="380" height="240" rx="18" fill="#041856" stroke="#7dd3fc" stroke-opacity="0.5" stroke-width="2.5"/>
+  <rect x="114" y="119" width="332" height="192" rx="10" fill="#02103b"/>
+  <!-- Grid inside monitor -->
+  <g stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1">
+    <path d="M114 165H446M114 215H446M114 265H446"/>
+    <path d="M180 119V311M260 119V311M340 119V311"/>
+  </g>
+  <!-- Chromatogram Peaks -->
+  <path d="M124 285 L165 285 L182 225 L198 285 L230 285 L252 145 L276 285 L318 285 L338 205 L356 285 L436 285" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="130" y="146" fill="#bae6fd" font-family="monospace" font-size="13" font-weight="bold">HPLC ASSAY · ICH Q1A(R2)</text>
+  <rect x="245" y="335" width="70" height="28" fill="#bae6fd"/>
+  <rect x="210" y="363" width="140" height="14" rx="7" fill="#e0f2fe"/>
+
+  <!-- Medical Flasks & Pipette (right) -->
+  <g transform="translate(520, 120)">
+    <path d="M75 110 L35 225 C30 238 38 248 52 248 H158 C172 248 180 238 175 225 L135 110 Z" fill="#0ea5e9" fill-opacity="0.28" stroke="#e0f2fe" stroke-width="3"/>
+    <path d="M54 185 L38 228 C35 236 42 244 52 244 H158 C168 244 175 236 172 228 L156 185 Z" fill="#38bdf8" fill-opacity="0.78"/>
+    <rect x="82" y="70" width="46" height="44" rx="4" fill="#bae6fd" fill-opacity="0.35" stroke="#e0f2fe" stroke-width="2.5"/>
+    <circle cx="88" cy="212" r="6" fill="#e0f2fe" fill-opacity="0.8"/>
+    <circle cx="118" cy="224" r="8" fill="#e0f2fe" fill-opacity="0.65"/>
+    <circle cx="132" cy="198" r="4" fill="#e0f2fe" fill-opacity="0.85"/>
+    <!-- Floating Medical Cross Badge -->
+    <circle cx="170" cy="40" r="32" fill="#0b39a8" stroke="#4ade80" stroke-width="2.5"/>
+    <rect x="164" y="24" width="12" height="32" rx="3" fill="#4ade80"/>
+    <rect x="154" y="34" width="32" height="12" rx="3" fill="#4ade80"/>
+  </g>
+</svg>

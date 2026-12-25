@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Insight Stability Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <svg class="brand-dna" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M6 3c0 5 12 5 12 10s-12 5-12 8" stroke="#0b39a8" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M18 3c0 5-12 5-12 10s12 5 12 8" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="8" y1="6.5" x2="16" y2="6.5" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="8" y1="15.5" x2="16" y2="15.5" stroke="#1d4ed8" stroke-width="1.6"/>
+</svg>
+        <span data-i18n="brand">Insight</span>
+      </a>
+
+      <nav>
+        <a href="index.html" class="active" data-i18n="nav_home">Home</a>
+        <a href="about.html" class="" data-i18n="nav_about">About</a>
+        <a href="services.html" class="" data-i18n="nav_services">Services</a>
+        <a href="process.html" class="" data-i18n="nav_process">Process</a>
+        <a href="certifications.html" class="" data-i18n="nav_certs">Certifications</a>
+        <a href="contact.html" class="" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Menu">☰</button>
+      <div class="nav-actions">
+        <button class="btn btn-lang" id="langToggle" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+  <ellipse cx="12" cy="12" rx="4" ry="9" stroke="currentColor" stroke-width="1.7"/>
+  <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1.7"/>
+</svg><span id="langLabel">AR</span></button>
+        <a href="contact.html" class="btn btn-primary" data-i18n="contact_btn">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill" style="margin-bottom:14px;display:inline-block;" data-i18n="cro_tag">CONTRACT RESEARCH ORGANIZATION</span>
+        <h1 data-i18n="hero_title">Certified Stability Studies &amp; Pharmaceutical Testing Services</h1>
+        <p data-i18n="hero_sub">Trusted laboratory solutions for pharmaceutical and cosmetic industries — delivering validated data and stamped reports that accelerate approvals.</p>
+
+        <div class="hero-cta">
+          <a href="services.html" class="btn btn-royal" data-i18n="explore_services">Explore Services +</a>
+          <a href="contact.html" class="btn btn-outline-light" data-i18n="contact_btn">Contact Us</a>
+        </div>
+
+        <div class="search-box">
+          <input id="serviceSearch" type="text" placeholder="Search services or pages..." data-i18n-placeholder="search_ph" />
+          <button class="btn btn-primary" type="button" id="searchGoBtn" data-i18n="search_btn">Search</button>
+        </div>
+
+        <div class="compliance-strip">
+          <span class="pill">ICH Q1A(R2)</span>
+          <span class="pill">ISO 17025</span>
+          <span class="pill">GLP</span>
+          <span class="pill">MOH APPROVED</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="images/hero-lab.svg" alt="Pharmaceutical Stability Chambers &amp; Medical Lab" class="lab-bg" />
+        <div class="chamber-tag live-tag">● LIVE · 25°C / 60%RH</div>
+        <div class="chamber-tag bottom-tag" data-i18n="chamber_tag">ICH-Q1A(R2) Compliant Chambers</div>
+      </div>
+    </div>
+
+    <div class="container stats-bar">
+      <div class="stat"><strong>10+</strong><span data-i18n="years_exp">Years Experience</span></div>
+      <div class="stat"><strong>500+</strong><span data-i18n="clients_served">Clients Served</span></div>
+      <div class="stat"><strong>2,000+</strong><span data-i18n="studies_done">Studies Completed</span></div>
+      <div class="stat"><strong>99.9%</strong><span data-i18n="data_integrity">Data Integrity</span></div>
+    </div>
+  </section>
+
+  <section class="section-soft">
+    <div class="container about-preview">
+      <div class="hero-card" style="min-height:260px;">
+        <img src="images/about-lab.svg" alt="Analytical HPLC Testing &amp; Medical Research" class="lab-bg" />
+        <div class="chamber-tag bottom-tag" data-i18n="sci_exc">Scientific Excellence</div>
+      </div>
+      <div>
+        <span class="eyebrow" data-i18n="about_tag">ABOUT</span>
+        <h2 style="font-size:2rem;color:var(--navy-900);margin:8px 0 12px;" data-i18n="about_title">Insight Stability Center</h2>
+        <p style="color:var(--ink-500);margin-bottom:20px;" data-i18n="about_desc">
+          Insight Stability Center is an independent Contract Research Organization specialized in ICH-compliant stability studies and analytical testing. We partner with pharmaceutical, cosmetic, and supplement manufacturers to deliver data that stands up to Ministry of Health scrutiny.
+        </p>
+        <a href="about.html" class="btn btn-primary" data-i18n="read_more">Read More →</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="nav_services">SERVICES</span>
+        <h2 data-i18n="services_title">Our Core Services</h2>
+        <p data-i18n="services_sub">Full-service stability and quality testing under one roof.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div><h3 data-i18n="s1_title">Stability Studies</h3><p data-i18n="s1_desc">Full ICH-aligned programs covering zones II, IIIa and IVb with stamped reporting.</p></div>
+          <div class="card-meta"><span data-i18n="s1_dur">6 – 36 Months</span><a href="services.html" data-i18n="read_more">Read More →</a></div>
+        </article>
+        <article class="card">
+          <div><h3 data-i18n="s2_title">Accelerated Stability</h3><p data-i18n="s2_desc">40°C / 75% RH testing to predict shelf-life and support early submissions.</p></div>
+          <div class="card-meta"><span data-i18n="s2_dur">6 Months</span><a href="services.html" data-i18n="read_more">Read More →</a></div>
+        </article>
+        <article class="card">
+          <div><h3 data-i18n="s3_title">Long-Term Stability</h3><p data-i18n="s3_desc">25°C or 30°C real-time studies that establish the commercial shelf-life.</p></div>
+          <div class="card-meta"><span data-i18n="s3_dur">12 – 36 Months</span><a href="services.html" data-i18n="read_more">Read More →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="nav_process">PROCESS</span>
+        <h2 data-i18n="flow_title">How a Study Flows</h2>
+        <p data-i18n="flow_sub">A transparent, auditable path from sample to signed report.</p>
+      </div>
+      <div class="flow-grid">
+        <div class="flow-card"><div class="flow-icon">01</div><h4 data-i18n="st1_title">Sample Receiving</h4></div>
+        <div class="flow-card"><div class="flow-icon">02</div><h4 data-i18n="st2_title">Sample Storage</h4></div>
+        <div class="flow-card"><div class="flow-icon">03</div><h4 data-i18n="st3_title">Stability Testing</h4></div>
+        <div class="flow-card"><div class="flow-icon">04</div><h4 data-i18n="st4_title">Periodic Testing</h4></div>
+        <div class="flow-card"><div class="flow-icon">05</div><h4 data-i18n="st5_title">Data Analysis</h4></div>
+        <div class="flow-card"><div class="flow-icon">06</div><h4 data-i18n="st6_title">Final Report</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-navy">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill" data-i18n="nav_certs">CERTIFICATIONS</span>
+        <h2 style="color:#fff;margin-top:12px;" data-i18n="certs_home_title">Certified &amp; Accredited</h2>
+        <p style="color:#cbd5e1;" data-i18n="certs_home_sub">Recognized by national and international regulatory bodies.</p>
+      </div>
+      <div class="grid-4">
+        <div class="feature-item"><h4 data-i18n="c1_title">Ministry of Health Approval</h4><p style="color:#cbd5e1;font-size:0.86rem;margin-top:6px;" data-i18n="c1_desc">Registered and recognized for official submission reports.</p></div>
+        <div class="feature-item"><h4 data-i18n="c2_title">ISO 17025</h4><p style="color:#cbd5e1;font-size:0.86rem;margin-top:6px;" data-i18n="c2_desc">Accredited for the competence of testing laboratories.</p></div>
+        <div class="feature-item"><h4 data-i18n="c3_title">GLP Compliance</h4><p style="color:#cbd5e1;font-size:0.86rem;margin-top:6px;" data-i18n="c3_desc">Operations aligned with Good Laboratory Practice principles.</p></div>
+        <div class="feature-item"><h4 data-i18n="c4_title">ISO 9001</h4><p style="color:#cbd5e1;font-size:0.86rem;margin-top:6px;" data-i18n="c4_desc">Quality management system certified and audited annually.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="banner-cta">
+        <div>
+          <h2 style="font-size:2rem;margin-bottom:6px;" data-i18n="contact_title">Contact Us</h2>
+          <p style="color:#e0f2fe;" data-i18n="cta_title">Tell us about your project — we respond within one business day.</p>
+        </div>
+        <a href="contact.html" class="btn btn-dark-cta" data-i18n="cta_btn">Request a Quote →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><svg class="brand-dna" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M6 3c0 5 12 5 12 10s-12 5-12 8" stroke="#0b39a8" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M18 3c0 5-12 5-12 10s12 5 12 8" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="8" y1="6.5" x2="16" y2="6.5" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="8" y1="15.5" x2="16" y2="15.5" stroke="#1d4ed8" stroke-width="1.6"/>
+</svg><span>Insight</span></div>
+          <p style="font-size:0.9rem;color:#cbd5e1;" data-i18n="footer_desc">Independent stability and analytical testing partner for pharmaceutical and cosmetic industries.</p>
+          <div class="social-row">
+  <a href="contact.html" aria-label="LinkedIn">in</a>
+  <a href="contact.html" aria-label="X">𝕏</a>
+  <a href="contact.html" aria-label="Facebook">f</a>
+  <a href="contact.html" aria-label="Instagram">◎</a>
+</div>
+        </div>
+        <div>
+          <h4 data-i18n="quick_links">QUICK LINKS</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav_about">About</a></li>
+            <li><a href="process.html" data-i18n="nav_process">Process</a></li>
+            <li><a href="certifications.html" data-i18n="nav_certs">Certifications</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="nav_services">SERVICES</h4>
+          <ul>
+            <li><a href="services.html" data-i18n="s1_title">Stability Studies</a></li>
+            <li><a href="services.html" data-i18n="s2_title">Accelerated Stability</a></li>
+            <li><a href="services.html" data-i18n="s3_title">Long-Term Stability</a></li>
+            <li><a href="services.html" data-i18n="s4_title">Pharmaceutical Testing</a></li>
+            <li><a href="services.html" data-i18n="s5_title">Cosmetic Testing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="nav_contact">CONTACT</h4>
+          <ul>
+            <li>insight.laboratories2025@gmail.com</li>
+            <li dir="ltr">123456789</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="copyright">© 2026 Insight Stability Center. All rights reserved.</span>
+        <span>ISO 17025 · GLP · ICH Q1A(R2)</span>
+        <span style="font-size:0.84rem;color:#cbd5e1;flex-basis:100%;">معمول بواسطة عبدالرحمن شاهين</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

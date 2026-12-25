@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#021247"/>
+      <stop offset="55%" stop-color="#0b39a8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <!-- Subtle medical grid -->
+  <g stroke="#7dd3fc" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800M0 480H800"/>
+    <path d="M80 0V520M160 0V520M240 0V520M320 0V520M400 0V520M480 0V520M560 0V520M640 0V520M720 0V520"/>
+  </g>
+  <circle cx="640" cy="110" r="170" fill="#38bdf8" fill-opacity="0.16"/>
+  <circle cx="150" cy="420" r="190" fill="#06b6d4" fill-opacity="0.12"/>
+
+  <!-- Lab bench -->
+  <rect x="0" y="395" width="800" height="125" fill="#03154a"/>
+  <rect x="0" y="392" width="800" height="5" fill="#38bdf8" fill-opacity="0.45"/>
+
+  <!-- Stability Chamber 1 -->
+  <rect x="65" y="110" width="210" height="282" rx="16" fill="#062169" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="85" y="130" width="170" height="36" rx="8" fill="#021247" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="100" y="153" fill="#4ade80" font-family="monospace" font-size="14" font-weight="bold">25.0°C  60%RH</text>
+  <rect x="85" y="180" width="170" height="190" rx="10" fill="url(#glass)" stroke="#bae6fd" stroke-opacity="0.35"/>
+  <!-- Shelves inside chamber -->
+  <line x1="90" y1="242" x2="250" y2="242" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="2"/>
+  <line x1="90" y1="306" x2="250" y2="306" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Medicine bottles & vials on shelves -->
+  <rect x="108" y="206" width="24" height="36" rx="5" fill="#e0f2fe" fill-opacity="0.85"/>
+  <rect x="112" y="198" width="16" height="8" rx="2" fill="#0284c7"/>
+  <rect x="142" y="206" width="24" height="36" rx="5" fill="#bae6fd" fill-opacity="0.85"/>
+  <rect x="146" y="198" width="16" height="8" rx="2" fill="#0369a1"/>
+  <rect x="180" y="212" width="18" height="30" rx="4" fill="#38bdf8" fill-opacity="0.85"/>
+  <rect x="206" y="212" width="18" height="30" rx="4" fill="#e0f2fe" fill-opacity="0.8"/>
+  <!-- Bottom shelf bottles -->
+  <rect x="112" y="268" width="28" height="38" rx="6" fill="#7dd3fc" fill-opacity="0.8"/>
+  <rect x="150" y="268" width="28" height="38" rx="6" fill="#e0f2fe" fill-opacity="0.85"/>
+  <rect x="188" y="268" width="28" height="38" rx="6" fill="#38bdf8" fill-opacity="0.78"/>
+  <!-- Flask on floor -->
+  <path d="M135 332 L120 364 C118 368 121 370 125 370 H165 C169 370 172 368 170 364 L155 332 Z" fill="url(#liquid)" stroke="#e0f2fe" stroke-width="1.8"/>
+  <rect x="139" y="320" width="12" height="14" fill="#e0f2fe" fill-opacity="0.5"/>
+
+  <!-- Microscope (center-right) -->
+  <g transform="translate(345, 130)">
+    <rect x="30" y="242" width="150" height="20" rx="8" fill="#e0f2fe"/>
+    <rect x="85" y="212" width="40" height="30" fill="#bae6fd"/>
+    <path d="M115 212 C165 212 175 115 120 65 L100 80 C138 118 135 182 95 190 Z" fill="#cbd5e1"/>
+    <rect x="45" y="165" width="90" height="10" rx="3" fill="#021247" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="65" y="65" width="28" height="75" rx="6" transform="rotate(-18 65 65)" fill="#f1f5f9"/>
+    <rect x="55" y="42" width="22" height="26" rx="4" transform="rotate(-18 55 42)" fill="#0b39a8"/>
+    <rect x="88" y="130" width="12" height="24" rx="2" fill="#38bdf8"/>
+    <circle cx="116" cy="148" r="14" fill="#0b39a8" stroke="#e0f2fe" stroke-width="3"/>
+    <rect x="70" y="200" width="40" height="8" rx="4" fill="#38bdf8"/>
+  </g>
+
+  <!-- Erlenmeyer Flask & Test Tube Rack (right) -->
+  <g transform="translate(555, 225)">
+    <!-- Rack -->
+    <rect x="0" y="95" width="170" height="14" rx="4" fill="#e0f2fe" fill-opacity="0.9"/>
+    <rect x="0" y="152" width="170" height="16" rx="4" fill="#bae6fd" fill-opacity="0.9"/>
+    <rect x="12" y="95" width="10" height="65" fill="#7dd3fc"/>
+    <rect x="148" y="95" width="10" height="65" fill="#7dd3fc"/>
+    <!-- Test Tubes -->
+    <rect x="34" y="38" width="20" height="114" rx="10" fill="url(#glass)" stroke="#e0f2fe" stroke-width="2"/>
+    <rect x="36" y="98" width="16" height="52" rx="8" fill="#38bdf8" fill-opacity="0.88"/>
+    <rect x="74" y="28" width="20" height="124" rx="10" fill="url(#glass)" stroke="#e0f2fe" stroke-width="2"/>
+    <rect x="76" y="84" width="16" height="66" rx="8" fill="#06b6d4" fill-opacity="0.88"/>
+    <rect x="114" y="44" width="20" height="108" rx="10" fill="url(#glass)" stroke="#e0f2fe" stroke-width="2"/>
+    <rect x="116" y="106" width="16" height="44" rx="8" fill="#7dd3fc" fill-opacity="0.88"/>
+  </g>
+
+  <!-- Molecule & ECG line overlay -->
+  <g stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="2">
+    <circle cx="520" cy="88" r="7" fill="#38bdf8"/>
+    <circle cx="570" cy="64" r="5" fill="#e0f2fe"/>
+    <circle cx="620" cy="95" r="8" fill="#0ea5e9"/>
+    <circle cx="585" cy="135" r="5" fill="#7dd3fc"/>
+    <line x1="520" y1="88" x2="570" y2="64"/>
+    <line x1="570" y1="64" x2="620" y2="95"/>
+    <line x1="620" y1="95" x2="585" y2="135"/>
+    <line x1="585" y1="135" x2="520" y2="88"/>
+  </g>
+</svg>
